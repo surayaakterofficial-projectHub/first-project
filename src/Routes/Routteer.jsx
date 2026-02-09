@@ -1,6 +1,6 @@
 
 
-import { createBrowserRouter } from "react-router-dom";
+import { createHashRouter } from "react-router-dom"; // HashRouter for GitHub Pages
 import Mainitems from "../MainItem/Mainitems";
 import HomeCard from "../FirstItems/HomeCard";
 import BookDetails from "../FirstItems/Bookdetails";
@@ -14,31 +14,32 @@ import Login from "../Authentication/Login";
 import Signup from "../Authentication/Signup";
 import PrivetRoute from "../Privet/PrivetRoute";
 
+// ✅ Import JSON directly from public folder
+// Move Books.json into 'public/Books.json'
+const fetchBooks = async () => {
+  const res = await fetch(`${import.meta.env.BASE_URL}Books.json`);
+  if (!res.ok) throw new Error("Books.json not found");
+  const data = await res.json();
+  return data.books;
+};
 
-const Routteer = createBrowserRouter([
-  // 🏠 Home → Banner + Navbar + Footer
+const Routteer = createHashRouter([
   {
     path: "/",
-    element: <PrivetRoute>
- <Mainitems />
-    </PrivetRoute>,
-
+    element: (
+      <PrivetRoute>
+        <Mainitems />
+      </PrivetRoute>
+    ),
     children: [
       {
         index: true,
         element: <HomeCard />,
-        loader: () =>
-          fetch("/Books.json")
-            .then(res => res.json())
-            .then(data => data.books),
+        loader: fetchBooks,
       },
-    ], 
-    
+    ],
   },
 
-
-
-  // 📘 BookDetails → Navbar + Footer only
   {
     path: "/book/:id",
     element: <DetailsLayout />,
@@ -47,71 +48,47 @@ const Routteer = createBrowserRouter([
         index: true,
         element: <BookDetails />,
         loader: async ({ params }) => {
-          const res = await fetch("/Books.json");
-          const data = await res.json();
-          return data.books.find(
-            b => b.id === parseInt(params.id)
-          );
+          const books = await fetchBooks();
+          return books.find(b => b.id === parseInt(params.id));
         },
-
       },
     ],
   },
 
-
-
-
-
-
-
+  {
+    path: "books",
+    element: <BBoks />,
+    loader: fetchBooks,
+  },
 
   {
-path: 'books',
-element:<BBoks></BBoks>,
-loader:()=>fetch('/Books.json')  
-.then(res => res.json())
-.then(data => data.books),
-
-
-},
-
-{
-path: '/ooks/:id',
-element:<Details></Details>,
- loader: async ({ params }) => {
-          const res = await fetch("/Books.json");
-          const data = await res.json();
-          return data.books.find(
-            bo => bo.id === parseInt(params.id)
-          );
-      
-
-}},
-
-
-{
-path:'/dashboard',
-element:<Dashboard></Dashboard>,
-},
-
-{
-  path:'/Purchased',
-  element:<Purchased></Purchased>
-}
-,
-/* {
-  path:'auth',
-  element:<AuthLayout></AuthLayout>,
-}, */
-    {
-      path:'login',
-      element:<Login></Login>,
+    path: "/books/:id",
+    element: <Details />,
+    loader: async ({ params }) => {
+      const books = await fetchBooks();
+      return books.find(bo => bo.id === parseInt(params.id));
     },
- {
-  path:'/register',
-  element:<Signup></Signup>
- },
+  },
 
+  {
+    path: "/dashboard",
+    element: <Dashboard />,
+  },
+
+  {
+    path: "/Purchased",
+    element: <Purchased />,
+  },
+
+  {
+    path: "login",
+    element: <Login />,
+  },
+
+  {
+    path: "/register",
+    element: <Signup />,
+  },
 ]);
 
 export default Routteer;
