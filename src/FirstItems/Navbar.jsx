@@ -11,13 +11,13 @@ const Navbar = () => {
 
   const normalLinkClass = ({ isActive }) =>
     isActive
-      ? "text-blue-700 font-semibold px-4 py-2 border-b-2 pb-[10px]"
-      : "text-blue-950 hover:text-blue-900 px-4 py-2 transition";
+      ? "<text-gray-95></text-gray-95>0   font-semibold px-4 py-2 border-b-2 pb-[10px]"
+      : "text-gray-900 hover:text-blue-950 px-4 py-2 transition";
 
   const loginLinkClass = ({ isActive }) =>
     isActive
-      ? "flex items-center gap-2 text-blue-700 font-bold border-b-2 border-black pb-1"
-      : "hover:text-blue-950 flex items-center gap-2 text-blue-800";
+      ? "flex items-center gap-2 text-blue-800 font-bold border-b-2 border-black pb-1"
+      : "hover:text-blue-950 flex items-center gap-2 text-blue-950";
 
   const handleLogout = () => {
     logout()

@@ -67,7 +67,7 @@ const Login = () => {
   return (
     <div className="flex justify-center items-center min-h-screen bg-gray-100">
       <div className="bg-white p-8 rounded w-80">
-        <h1 className="text-3xl text-center mb-5 font-mono">Please Login</h1>
+        <h1 className="text-3xl text-center mb-5 font-mono text-black font-bold">Please Login</h1>
 
         <button onClick={() => handleSocialLogin(googleLogin)} className="btn w-full mb-3">
           <FaGoogle /> Continue with Google
