@@ -1,0 +1,385 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "name": "Atomic Habits",
+      "rating": 2.8,
+      "publishedYear": 2018,
+      "price": 15.99,
+      "image": "https://media.istockphoto.com/id/2198316237/photo/composite-trend-artwork-sketch-image-3d-photo-collage-of-huge-black-white-silhouette-hand.jpg?s=1024x1024&w=is&k=20&c=x-1_djtrRsak4aEcXlOzv2O6Dimju8l0OmALdrCIXm8=",
+      "details": "A practical guide to building good habits and breaking bad ones.",
+      "language": "English",
+      "writer": {
+        "id": 1,
+        "name": "James Clear",
+        "birthYear": 1986,
+        "deathYear": null,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 1
+      }
+    },
+    {
+      "id": 2,
+      "name": "The Alchemist",
+      "rating": 4.6,
+      "publishedYear": 1988,
+      "price": 12.50,
+      "image": "https://i.ibb.co.com/5g1mStW5/download-1.jpg",
+      "details": "A philosophical story about following dreams and destiny.",
+      "language": "English",
+      "writer": {
+        "id": 2,
+        "name": "Paulo Coelho",
+        "birthYear": 1947,
+        "deathYear": null,
+        "language": "Portuguese",
+        "country": "Brazil",
+        "booksCount": 5
+      }
+    },
+    {
+      "id": 3,
+      "name": "1984",
+      "rating": 3.7,
+      "publishedYear": 1949,
+      "price": 10.99,
+      "image": "https://media.istockphoto.com/id/2188069914/photo/modern-living-room-interior-with-armchair-floor-lamp-coffee-table-and-non-traditional.jpg?s=612x612&w=0&k=20&c=G-pmRXPa9tvqmZ4ONATWM1gOh3BT0TdByS9liDxMAcg=",
+      "details": "A dystopian novel about surveillance and totalitarian power.",
+      "language": "English",
+      "writer": {
+        "id": 3,
+        "name": "George Orwell",
+        "birthYear": 1903,
+        "deathYear": 1950,
+        "language": "English",
+        "country": "UK",
+        "booksCount": 6
+      }
+    },
+    {
+      "id": 4,
+      "name": "Rich Dad Poor Dad",
+      "rating": 4.9,
+      "publishedYear": 1997,
+      "price": 14.00,
+      "image": "https://tse1.mm.bing.net/th/id/OIP.9--77fXO1lmq5i1qglQi4AHaFj?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "details": "Personal finance lessons through contrasting mindsets.",
+      "language": "English",
+      "writer": {
+        "id": 4,
+        "name": "Robert Kiyosaki",
+        "birthYear": 1947,
+        "deathYear": null,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 12
+      }
+    },
+    {
+      "id": 5,
+      "name": "Deep Work",
+      "rating": 4.0,
+      "publishedYear": 2016,
+      "price": 16.75,
+      "image": "https://media.istockphoto.com/id/2189586571/photo/young-brunette-woman-choosing-a-book-in-a-bookstore-back-view.jpg?s=612x612&w=is&k=20&c=j-4_7WPYYqFM3gKQg8odpNw35LF09cyGIcX7jTByqTE=",
+      "details": "How to focus deeply in a distracted world.",
+      "language": "English",
+      "writer": {
+        "id": 5,
+        "name": "Cal Newport",
+        "birthYear": 1982,
+        "deathYear": null,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 4
+      }
+    },
+    {
+      "id": 6,
+      "name": "Think and Grow Rich",
+      "rating": 3.6,
+      "publishedYear": 1937,
+      "price": 11.99,
+      "image":"https://tse1.mm.bing.net/th/id/OIP.kFHDcSF-OMCrja58sOExYwHaLa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "details": "A mindset-based approach to success and wealth.",
+      "language": "English",
+      "writer": {
+        "id": 6,
+        "name": "Napoleon Hill",
+        "birthYear": 1883,
+        "deathYear": 1970,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 9
+      }
+    },
+    {
+      "id": 7,
+      "name": "The Power of Now",
+      "rating": 4.3,
+      "publishedYear": 1997,
+      "price": 13.49,
+      "image":  "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "details": "Spiritual guide to living in the present moment.",
+      "language": "English",
+      "writer": {
+        "id": 7,
+        "name": "Eckhart Tolle",
+        "birthYear": 1948,
+        "deathYear": null,
+        "language": "German/English",
+        "country": "Germany/Canada",
+        "booksCount": 3
+      }
+    },
+    {
+      "id": 8,
+      "name": "Man’s Search for Meaning",
+      "rating": 3.7,
+      "publishedYear": 1946,
+      "price": 12.99,
+      "image": "https://covers.openlibrary.org/b/id/8232427-L.jpg",
+      "details": "A powerful reflection on purpose and resilience.",
+      "language": "English",
+      "writer": {
+        "id": 8,
+        "name": "Viktor E. Frankl",
+        "birthYear": 1905,
+        "deathYear": 1997,
+        "language": "German",
+        "country": "Austria",
+        "booksCount": 5
+      }
+    },
+    {
+      "id": 9,
+      "name": "The 7 Habits of Highly Effective People",
+      "rating": 4.1,
+      "publishedYear": 1989,
+      "price": 17.99,
+      "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc",
+      "details": "Principle-centered approach to personal effectiveness.",
+      "language": "English",
+      "writer": {
+        "id": 9,
+        "name": "Stephen R. Covey",
+        "birthYear": 1932,
+        "deathYear": 2012,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 7
+      }
+    },
+    {
+      "id": 10,
+      "name": "How to Win Friends & Influence People",
+      "rating": 4.6,
+      "publishedYear": 1936,
+      "price": 11.50,
+      "image": "https://covers.openlibrary.org/b/id/15153364-L.jpg",
+      "details": "Timeless guide to communication and relationships.",
+      "language": "English",
+      "writer": {
+        "id": 10,
+        "name": "Dale Carnegie",
+        "birthYear": 1888,
+        "deathYear": 1955,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 10
+      }
+    },
+    {
+      "id": 11,
+      "name": "The Subtle Art of Not Giving a F*ck",
+      "rating": 3.1,
+      "publishedYear": 2016,
+      "price": 14.25,
+      "image": "https://covers.openlibrary.org/b/id/8226191-L.jpg",
+      "details": "A counterintuitive approach to living a good life.",
+      "language": "English",
+      "writer": {
+        "id": 11,
+        "name": "Mark Manson",
+        "birthYear": 1984,
+        "deathYear": null,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 2
+      }
+    },
+    {
+      "id": 12,
+      "name": "Ikigai",
+      "rating": 3.2,
+      "publishedYear": 2016,
+      "price": 13.99,
+      "image": 
+      "https://i.ibb.co.com/mrdgD4LM/images-1.jpg" ,
+      "details": "Discovering purpose and happiness in daily life.",
+      "language": "English",
+      "writer": {
+        "id": 12,
+        "name": "Hector Garcia",
+        "birthYear": 1981,
+        "deathYear": null,
+        "language": "Spanish",
+        "country": "Spain",
+        "booksCount": 3
+      }
+    },
+    {
+      "id": 13,
+      "name": "The Hobbit",
+      "rating": 4.9,
+      "publishedYear": 1937,
+      "price": 18.50,
+      "image": "https://images.unsplash.com/photo-1524578271613-d550eacf6090",
+      "details": "A fantasy adventure in Middle-earth.",
+      "language": "English",
+      "writer": {
+        "id": 13,
+        "name": "J.R.R. Tolkien",
+        "birthYear": 1892,
+        "deathYear": 1973,
+        "language": "English",
+        "country": "UK",
+        "booksCount": 30
+      }
+    },
+    {
+      "id": 14,
+      "name": "Harry Potter and the Sorcerer’s Stone",
+      "rating": 4.9,
+      "publishedYear": 1997,
+      "price": 19.99,
+      "image":"https://i.ibb.co.com/hRfnm4sh/9781408855652.jpg" ,
+      "details": "The beginning of the magical Harry Potter series.",
+      "language": "English",
+      "writer": {
+        "id": 14,
+        "name": "J.K. Rowling",
+        "birthYear": 1965,
+        "deathYear": null,
+        "language": "English",
+        "country": "UK",
+        "booksCount": 15
+      }
+    },
+    {
+      "id": 15,
+      "name": "The Great Gatsby",
+      "rating": 4.4,
+      "publishedYear": 1925,
+      "price": 10.75,
+      "image": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781524879761/the-great-gatsby-9781524879761_hr.jpg",
+      "details": "A tragic story of wealth, love, and ambition.",
+      "language": "English",
+      "writer": {
+        "id": 15,
+        "name": "F. Scott Fitzgerald",
+        "birthYear": 1896,
+        "deathYear": 1940,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 5
+      }
+    },
+    {
+      "id": 16,
+      "name": "To Kill a Mockingbird",
+      "rating": 4.8,
+      "publishedYear": 1960,
+      "price": 14.99,
+      "image": "https://i.ibb.co.com/99Dwd54s/9781785151552.jpg",
+      "details": "A novel about justice and racial inequality.",
+      "language": "English",
+      "writer": {
+        "id": 16,
+        "name": "Harper Lee",
+        "birthYear": 1926,
+        "deathYear": 2016,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 2
+      }
+    },
+    {
+      "id": 17,
+      "name": "Animal Farm",
+      "rating": 4.5,
+      "publishedYear": 1945,
+      "price": 9.99,
+      "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66",
+      "details": "A political allegory told through animals.",
+      "language": "English",
+      "writer": {
+        "id": 3,
+        "name": "George Orwell",
+        "birthYear": 1903,
+        "deathYear": 1950,
+        "language": "English",
+        "country": "UK",
+        "booksCount": 6
+      }
+    },
+    {
+      "id": 18,
+      "name": "Pride and Prejudice",
+      "rating": 4.6,
+      "publishedYear": 1813,
+      "price": 11.25,
+      "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93",
+      "details": "A classic romantic novel.",
+      "language": "English",
+      "writer": {
+        "id": 17,
+        "name": "Jane Austen",
+        "birthYear": 1775,
+        "deathYear": 1817,
+        "language": "English",
+        "country": "UK",
+        "booksCount": 7
+      }
+    },
+    {
+      "id": 19,
+      "name": "The Catcher in the Rye",
+      "rating": 4.0,
+      "publishedYear": 1951,
+      "price": 10.50,
+      "image": "https://static.wikitide.net/allthetropeswiki/a/a9/Catcher_rye_7408.jpg",
+      "details": "A story of teenage angst and alienation.",
+      "language": "English",
+      "writer": {
+        "id": 18,
+        "name": "J.D. Salinger",
+        "birthYear": 1919,
+        "deathYear": 2010,
+        "language": "English",
+        "country": "USA",
+        "booksCount": 4
+      }
+    },
+    {
+      "id": 20,
+      "name": "Deep Learning with JavaScript",
+      "rating": 4.3,
+      "publishedYear": 2019,
+      "price": 21.99,
+      "image": "https://th.bing.com/th/id/R.afc0f2591385c52b78d5a54812d440ba?rik=HILYQKXJ7rOnag&pid=ImgRaw&r=0",
+      "details": "A technical guide for modern JavaScript developers.",
+      "language": "English",
+      "writer": {
+        "id": 19,
+        "name": "Shanqing Cai",
+        "birthYear": 1980,
+        "deathYear": null,
+        "language": "English",
+        "country": "China/USA",
+        "booksCount": 3
+      }
+    }
+  ]
+}
